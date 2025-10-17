@@ -1,0 +1,4 @@
+case_id,defendant_name,plaintiff_name,description
+CASE001,John Doe,DebtCollector Inc.,Judgment enforcement - unpaid invoice
+CASE002,Jane Smith,Legal Services Group,Breach of contract recovery
+CASE003,Michael Johnson,Capital Partners LP,Fraudulent transaction investigation
